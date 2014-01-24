@@ -15,3 +15,23 @@ It's time for us to connect with the knight character. The knight character has 
 Technically, all this is a set of configuration files, media files and LUA scripts which are served by WoG server and interpreted by WoG client.
 
 The current state of the project (as of 23/01/2014) is proof of concept. There are many things to add and many things to fix or clean-up but it works in some kind of limited way.
+
+# Dependancies
+
+Required dependancies are:
+
+glib 2.0
+gtk+ 2.0
+gconf 2.0
+libconfig
+liblua
+
+# Build
+
+From the "code" sub-directory, you just have to issue common autotools commands:
+
+autoreconf -i
+./configure
+make
+
+This will give you 2 binaries: code/client/wog_client and code/server/wog_server
