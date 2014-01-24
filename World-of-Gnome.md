@@ -30,8 +30,25 @@ Required dependancies are:
 
 From the "code" sub-directory, you just have to issue common autotools commands:
 
-autoreconf -i
-./configure
-make
+`autoreconf -i`  
+`./configure`   
+`make`
 
-This will give you 2 binaries: code/client/wog_client and code/server/wog_server
+This will give you 2 binaries: **code/client/wog_client** and **code/server/wog_server**
+
+# Installing
+
+You will need to run first **wog_server**. All data needed by **wog_server** must be copied in the **~/.config/wog/server** directory.
+
+If you want to play demo01 available in the source tree, you just have to run `mkdir -p ~/.config/wog/server;cp -R data/demo01/* ~/.config/wog/server` then you can run `code/server/wog_server`
+
+# Playing
+
+You will need to run **wog_client**. All data needed by **wog_client** are served by **wog_server**. You just have to connect to the server and the client will download the required files.
+You can pass all connection information directly on the command line:
+
+* ip: the **wog_server** IP.
+* user: your user name.
+* pass: your password.
+
+To play with user "toto" in "demo01" on a locally running **wog_server**, just run `cd code/client;./wog_client -ip 127.0.0.1 -user toto -pass toto`
