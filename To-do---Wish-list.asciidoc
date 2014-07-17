@@ -3,6 +3,8 @@
  - characters as platform/transport.
  - item specific action (will probably appear in contextual menu on client side).
  - sprite orientation.
+ - NPC communication system
+ - Quest system ?
 
 * Client
  - Right click to redo the same action.
