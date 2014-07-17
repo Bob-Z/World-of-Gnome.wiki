@@ -5,6 +5,7 @@
  - sprite orientation.
  - NPC communication system
  - Quest system ?
+ - Create character system
 
 * Client
  - Right click to redo the same action.
