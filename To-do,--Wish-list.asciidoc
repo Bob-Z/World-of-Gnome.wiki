@@ -14,3 +14,6 @@
  - Tooltips.
  - Highlight mouse over tile (add an alpha value ?).
  - Add zoom capability.
+
+* General
+ - Get rid of GLib dependancies in favor or SDL
