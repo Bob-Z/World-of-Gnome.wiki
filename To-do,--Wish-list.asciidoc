@@ -6,6 +6,7 @@
  - NPC communication system
  - Quest system ?
  - Create character system
+ - collision character script
 
 * Client
  - Right click to redo the same action.
@@ -17,3 +18,5 @@
 
 * General
  - Get rid of GLib dependancies in favor or SDL
+ - Refactoring file I/O
+ - Refactoring map (level, tile name as XXXXxYYYY)
