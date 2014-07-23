@@ -20,3 +20,4 @@
  - Get rid of GLib dependancies in favor or SDL
  - Refactoring file I/O
  - Refactoring map (level, tile name as XXXXxYYYY)
+ - add advanced options to log (filtering by file, by function)
