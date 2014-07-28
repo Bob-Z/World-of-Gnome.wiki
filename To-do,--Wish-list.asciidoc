@@ -1,5 +1,5 @@
 * Syntax / protocol
- - Add font files in demo's root directory
+ - Add a font subdirectory and default font files (chat, UI...).
 
 * Server
  - Add cool down timer on action file (rather than on LUA script file).
@@ -16,7 +16,7 @@
  - Tooltips.
  - Highlight mouse over tile (add an alpha value ?).
  - Add zoom capability.
- - Download default fonts
+ - Download default font files.
 
 * General
  - Get rid of GLib dependancies in favor or SDL
