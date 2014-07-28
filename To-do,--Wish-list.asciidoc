@@ -21,6 +21,7 @@
 * General
  - Get rid of GLib dependancies in favor or SDL
  - Refactoring map (level, tile name as XXXXxYYYY)
+ - Log: Display thread name and GetTicks instead of clock
 
 DONE
 
