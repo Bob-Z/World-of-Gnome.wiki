@@ -9,8 +9,6 @@
  - collision character script
 
 * Client
- - Right click to redo the same action.
- - Display inventory's selected item under equipment.
  - Percentage related fill-in of attribute background.
  - Tooltips.
  - Highlight mouse over tile (add an alpha value ?).
@@ -18,6 +16,14 @@
 
 * General
  - Get rid of GLib dependancies in favor or SDL
- - Refactoring file I/O
  - Refactoring map (level, tile name as XXXXxYYYY)
+
+DONE
+
+* Client
+ - Right click to redo the same action.
+ - Display inventory's selected item under equipment.
+
+* General
+ - Refactoring file I/O
  - add advanced options to log (filtering by file, by function)
