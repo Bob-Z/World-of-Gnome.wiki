@@ -21,7 +21,6 @@
 * General
  - Get rid of GLib dependancies in favor or SDL
  - Refactoring map (level, tile name as XXXXxYYYY)
- - Log: Display thread name and GetTicks instead of clock
 
 DONE
 
@@ -32,3 +31,4 @@ DONE
 * General
  - Refactoring file I/O
  - add advanced options to log (filtering by file, by function)
+ - Log: Display thread name and GetTicks instead of clock
