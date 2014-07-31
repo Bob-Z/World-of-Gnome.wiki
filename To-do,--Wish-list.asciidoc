@@ -5,17 +5,16 @@
  - Add cool down timer on action file (rather than on LUA script file).
  - characters as platform/transport.
  - item specific action (will probably appear in contextual menu on client side).
- - sprite orientation.
  - NPC communication system
  - Quest system ?
  - Create character system
  - collision character script
+ - buff
 
 * Client
  - Percentage related fill-in of attribute background.
  - Tooltips.
  - Highlight mouse over tile (add an alpha value ?).
- - Add zoom capability.
  - Download default font files.
 
 * General
@@ -24,9 +23,13 @@
 
 DONE
 
+* Server
+ - sprite orientation.
+
 * Client
  - Right click to redo the same action.
  - Display inventory's selected item under equipment.
+ - Add zoom capability.
 
 * General
  - Refactoring file I/O
