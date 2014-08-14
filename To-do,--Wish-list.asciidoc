@@ -12,12 +12,14 @@
  - buff
 
 * Client
+ - Connection screen
  - Percentage related fill-in of attribute background.
  - Tooltips.
  - Highlight mouse over tile (add an alpha value ?).
  - Download default font files.
 
 * General
+ - World selection
  - Refactoring map (level, tile name as XXXXxYYYY)
 
 DONE
