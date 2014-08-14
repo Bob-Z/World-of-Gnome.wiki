@@ -18,7 +18,6 @@
  - Download default font files.
 
 * General
- - Get rid of GLib dependancies in favor or SDL
  - Refactoring map (level, tile name as XXXXxYYYY)
 
 DONE
@@ -32,6 +31,7 @@ DONE
  - Add zoom capability.
 
 * General
+ - Get rid of GLib dependancies in favor or SDL
  - Refactoring file I/O
  - add advanced options to log (filtering by file, by function)
  - Log: Display thread name and GetTicks instead of clock
