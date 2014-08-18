@@ -3,7 +3,6 @@
 
 * Server
  - Add cool down timer on action file (rather than on LUA script file).
- - characters as platform/transport.
  - item specific action (will probably appear in contextual menu on client side).
  - Player to NPC communication system
  - Quest system ?
@@ -26,6 +25,7 @@ DONE
 
 * Server
  - sprite orientation.
+ - characters as platform/transport.
 
 * Client
  - Right click to redo the same action.
