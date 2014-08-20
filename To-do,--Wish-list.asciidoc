@@ -19,7 +19,7 @@
 
 * General
  - World selection
- - Refactoring map (level, tile name as XXXXxYYYY)
+ - Refactoring map (2 image set (foreground/background), 1 type set)
 
 DONE
 
