@@ -19,7 +19,6 @@
 
 * General
  - World selection
- - Refactoring map (2 image set (foreground/background), 1 type set)
  - Timing selection (real-time, turn based, number of action point...)
 
 DONE
@@ -38,3 +37,4 @@ DONE
  - Refactoring file I/O
  - add advanced options to log (filtering by file, by function)
  - Log: Display thread name and GetTicks instead of clock
+ - Refactoring map (2 image set (foreground/background), 1 type set)
