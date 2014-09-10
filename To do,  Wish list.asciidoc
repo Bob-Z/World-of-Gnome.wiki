@@ -15,6 +15,7 @@
  - Tooltips.
  - Highlight mouse over tile (add an alpha value ?).
  - Download default font files.
+ - Always show play field under UI (for inventory and speak screen)
 
 * General
  - World selection
