@@ -20,6 +20,7 @@
  - World selection
  - Timing selection (real-time, turn based, number of action point...)
  - Replace strtok with a function detecting empty strings (strsep)
+ - crypt password
 
 DONE
 
