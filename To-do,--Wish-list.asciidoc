@@ -8,6 +8,7 @@
  - Create character system
  - collision character script
  - buff
+ - Refactor code so that a single context manage both it's command socket and its data socket. This will allow proper player disconnection.
 
 * Client
  - Connection screen
