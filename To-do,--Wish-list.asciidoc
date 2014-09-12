@@ -8,7 +8,7 @@
  - Create character system
  - collision character script
  - buff
- - Refactor code so that a single context manage both it's command socket and its data socket. This will allow proper player disconnection.
+ - Refactor code so that a single context manage both it's command socket and its data socket. This will allow proper player disconnection + add a new "disconnect" command.
 
 * Client
  - Connection screen
@@ -21,7 +21,6 @@
 * General
  - World selection
  - Timing selection (real-time, turn based, number of action point...)
- - Replace strtok with a function detecting empty strings (strsep)
  - crypt password
 
 DONE
@@ -42,3 +41,4 @@ DONE
  - add advanced options to log (filtering by file, by function)
  - Log: Display thread name and GetTicks instead of clock
  - Refactoring map (2 image set (foreground/background), 1 type set)
+ - Replace strtok with a function detecting empty strings (strsep)
