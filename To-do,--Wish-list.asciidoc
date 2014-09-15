@@ -15,7 +15,6 @@
  - Percentage related fill-in of attribute background.
  - Tooltips.
  - Download default font files.
- - Always show play field under UI (for inventory and speak screen)
 
 * General
  - World selection
@@ -34,6 +33,7 @@ DONE
  - Display inventory's selected item under equipment.
  - Add zoom capability.
  - Highlight mouse over tile (add an alpha value ?).
+ - Always show play field under UI (for inventory and speak screen)
 
 * General
  - Get rid of GLib dependancies in favor or SDL
