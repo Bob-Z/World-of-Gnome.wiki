@@ -19,7 +19,6 @@
 * General
  - World selection
  - Timing selection (real-time, turn based, number of action point...)
- - crypt password
 
 DONE
 
