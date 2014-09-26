@@ -1,5 +1,6 @@
 * Syntax / protocol
  - Add a font subdirectory and default font files (chat, UI...).
+ - Allow media download from http servers
 
 * Server
  - Add cool down timer on action file (rather than on LUA script file).
