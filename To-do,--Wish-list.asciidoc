@@ -25,6 +25,11 @@
  - Sound
  - Animations
 
+* Demo
+ - Ant demo for infinite map creation
+ - Dungeon master like spell casting
+ - RLTiles media
+
 DONE
 
 * Server
