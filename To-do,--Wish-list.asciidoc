@@ -1,5 +1,4 @@
 * Syntax / protocol
- - Allow multiple tile type for a given tile (maybe rename "type" to "tag")
  - Add facilities to add "tags" to characters,items and maps.
  - Add a font subdirectory and default font files (chat, UI...).
  - Allow media download from http servers
