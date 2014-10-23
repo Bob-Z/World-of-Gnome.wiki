@@ -29,6 +29,7 @@
  - Ant demo for infinite map creation
  - Dungeon master like spell casting
  - RLTiles media
+ - Battle for Wesnoth media
 
 DONE
 
