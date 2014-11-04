@@ -21,14 +21,12 @@
 * General
  - World selection
  - Timing selection (real-time, turn based, number of action point...)
- - Map display type (regular, isometric...)
+ - Map display type (regular, isometric, hexagone...)
  - Sound
  - Animations
 
 * Demo
- - Ant demo for infinite map creation
  - Dungeon master like spell casting
- - RLTiles media
  - Battle for Wesnoth media
 
 DONE
@@ -55,3 +53,7 @@ DONE
  - Log: Display thread name and GetTicks instead of clock
  - Refactoring map (2 image set (foreground/background), 1 type set)
  - Replace strtok with a function detecting empty strings (strsep)
+
+* Demo
+ - Ant demo for infinite map creation
+ - RLTiles media
