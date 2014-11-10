@@ -35,22 +35,22 @@
 
 # DONE
 
-# Syntax / protocol
+## Syntax / protocol
  - Add script param to action configuration file (a la map event)
 
-# Server
+## Server
  - sprite orientation.
  - characters as platform/transport.
  - Player to NPC communication system
 
-# Client
+## Client
  - Right click to redo the same action.
  - Display inventory's selected item under equipment.
  - Add zoom capability.
  - Highlight mouse over tile (add an alpha value ?).
  - Always show play field under UI (for inventory and speak screen)
 
-# General
+## General
  - Get rid of GLib dependancies in favor or SDL
  - Refactoring file I/O
  - add advanced options to log (filtering by file, by function)
@@ -58,6 +58,6 @@
  - Refactoring map (2 image set (foreground/background), 1 type set)
  - Replace strtok with a function detecting empty strings (strsep)
 
-# Demo
+## Demo
  - Ant demo for infinite map creation
  - RLTiles media
