@@ -3,6 +3,8 @@
  - Add facilities to add "tags" to characters,items and maps.
  - Add a font subdirectory and default font files (chat, UI...).
  - Allow media download from http servers
+ - Allow sending of individual data of a configuration file from server to client (useful for tile set and types)
+ - character sprite should be a list of stacked image file (useful for RLTiles puppets media)
 
 ## Server
  - Add cool down timer on action file (rather than on LUA script file).
@@ -25,6 +27,7 @@
  - Map display type (regular, isometric, hexagone...)
  - Sound
  - Animations
+ - Pop-up window (same way speak screen is sent ?)
 
 ## Demo
  - Dungeon master like spell casting
