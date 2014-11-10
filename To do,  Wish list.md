@@ -3,7 +3,7 @@
  - Add facilities to add "tags" to characters,items and maps.
  - Add a font subdirectory and default font files (chat, UI...).
  - Allow media download from http servers
- - Allow sending of individual data of a configuration file from server to client (useful for tile set and types)
+ - Allow sending of individual data of a configuration file from server to client (useful for tile set and types) i.e. network equivalent functions to  entry_write_*. 
  - character sprite should be a list of stacked image file (useful for RLTiles puppets media)
 
 ## Server
