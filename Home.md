@@ -20,10 +20,11 @@ The current state of the project (as of 23/01/2014) is proof of concept. There a
 
 Required dependancies are:
 
-* glib 2.0
-* gtk+ 2.0
+* sdl 2.0
 * libconfig
 * liblua
+* libpng
+* libgif
 
 # Build
 
