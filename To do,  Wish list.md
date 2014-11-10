@@ -1,9 +1,10 @@
-* Syntax / protocol
+# TODO
+## Syntax / protocol
  - Add facilities to add "tags" to characters,items and maps.
  - Add a font subdirectory and default font files (chat, UI...).
  - Allow media download from http servers
 
-* Server
+## Server
  - Add cool down timer on action file (rather than on LUA script file).
  - item specific action (will probably appear in contextual menu on client side).
  - Quest system ?
@@ -12,41 +13,41 @@
  - buff
  - Bufferize network command ( context send ) for a single script execution to minimize network bandwidth.
 
-* Client
+## Client
  - Connection screen
  - Percentage related fill-in of attribute background.
  - Tooltips.
  - Download default font files.
 
-* General
+## General
  - World selection
  - Timing selection (real-time, turn based, number of action point...)
  - Map display type (regular, isometric, hexagone...)
  - Sound
  - Animations
 
-* Demo
+## Demo
  - Dungeon master like spell casting
  - Battle for Wesnoth media
 
-DONE
+# DONE
 
-* Syntax / protocol
+# Syntax / protocol
  - Add script param to action configuration file (a la map event)
 
-* Server
+# Server
  - sprite orientation.
  - characters as platform/transport.
  - Player to NPC communication system
 
-* Client
+# Client
  - Right click to redo the same action.
  - Display inventory's selected item under equipment.
  - Add zoom capability.
  - Highlight mouse over tile (add an alpha value ?).
  - Always show play field under UI (for inventory and speak screen)
 
-* General
+# General
  - Get rid of GLib dependancies in favor or SDL
  - Refactoring file I/O
  - add advanced options to log (filtering by file, by function)
@@ -54,6 +55,6 @@ DONE
  - Refactoring map (2 image set (foreground/background), 1 type set)
  - Replace strtok with a function detecting empty strings (strsep)
 
-* Demo
+# Demo
  - Ant demo for infinite map creation
  - RLTiles media
