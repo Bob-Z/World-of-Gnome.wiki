@@ -28,6 +28,7 @@
  - Sound
  - Animations
  - Pop-up window (same way speak screen is sent ?)
+ - map list (multiple map files rendered by the client)
 
 ## Demo
  - Dungeon master like spell casting
