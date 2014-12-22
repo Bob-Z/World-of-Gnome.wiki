@@ -10,7 +10,7 @@
  - Add cool down timer on action file (rather than on LUA script file).
  - item specific action (will probably appear in contextual menu on client side).
  - Quest system ?
- - Create character system
+ - Character creation system
  - collision character script
  - buff
  - Bufferize network command ( context send ) for a single script execution to minimize network bandwidth.
@@ -26,8 +26,7 @@
  - Timing selection (real-time, turn based, number of action point...)
  - Map display type (regular, isometric, hexagone...)
  - Sound
- - Animations
- - Pop-up window (same way speak screen is sent ?)
+ - Animations ("bullet" between two sprites)
  - map list (multiple map files rendered by the client)
 
 ## Demo
@@ -58,6 +57,7 @@
  - Log: Display thread name and GetTicks instead of clock
  - Refactoring map (2 image set (foreground/background), 1 type set)
  - Replace strtok with a function detecting empty strings (strsep)
+ - Pop-up window (same way speak screen is sent ?)
 
 ## Demo
  - Ant demo for infinite map creation
