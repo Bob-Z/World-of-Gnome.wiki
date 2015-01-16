@@ -36,19 +36,20 @@ From the "code" sub-directory, you just have to issue common autotools commands:
 
 This will give you 2 binaries: **code/client/wog_client** and **code/server/wog_server**
 
-# Installing
-
-You will need to run first **wog_server**. All data needed by **wog_server** must be copied in the **~/.config/wog/server** directory.
-
-If you want to play demo01 available in the source tree, you just have to run `mkdir -p ~/.config/wog/server;cp -R data/demo01/* ~/.config/wog/server` then you can run `code/server/wog_server`
-
 # Playing
 
-You will need to run **wog_client**. All data needed by **wog_client** are served by **wog_server**. You just have to connect to the server and the client will download the required files.
+First you need a server running. For a server running demo01, from the "code" directory, you may type:
+
+./server/wog_server --input ../data/demo01
+
+You will then need to run **wog_client**. All data needed by **wog_client** are served by **wog_server**. You just have to connect to the server and the client will download the required files.
 You can pass all connection information directly on the command line:
 
 * ip: the **wog_server** IP.
 * user: your user name.
 * pass: your password.
 
-To play with user "toto" in "demo01" on a locally running **wog_server**, just run `cd code/client;./wog_client -ip 127.0.0.1 -user toto -pass toto`
+To play as user "bob" in "demo01" on a locally running **wog_server**, from the "code" directory just type:
+`./client/wog_client -ip 127.0.0.1 -user bob -pass bob`
+
+All demo should have a "bob" user with password "bob". Nearly all demo should have a second user called "zed" with password "zed"
