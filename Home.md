@@ -34,7 +34,7 @@ From the "code" sub-directory, you just have to issue common autotools commands:
 `./configure`   
 `make`
 
-This will give you 2 binaries: **code/client/wog_client** and **code/server/wog_server**
+This will give you 2 binaries: **client/wog_client** and **server/wog_server**
 
 # Playing
 
