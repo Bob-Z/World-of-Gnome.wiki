@@ -20,7 +20,6 @@ The current state of the project (as of 23/01/2014) is proof of concept. There a
 
 In Ubuntu 14.04, from the **code** sub-directory:
 
-`
     git submodule init
     git submodule update
 
@@ -29,7 +28,6 @@ In Ubuntu 14.04, from the **code** sub-directory:
     autoreconf -i
     ./configure
     make
-`
 
 This will give you 2 binaries: **client/wog_client** and **server/wog_server**
 
