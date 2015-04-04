@@ -45,6 +45,7 @@ You can pass all connection information directly on the command line:
 * pass: your password.
 
 To play as user "bob" in "demo01" on a locally running **wog_server**, from the "code" directory just type:
+
     ./client/wog_client -ip 127.0.0.1 -user bob -pass bob
 
 All demo should have a "bob" user with password "bob". Nearly all demo should have a second user called "zed" with password "zed"
