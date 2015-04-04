@@ -16,23 +16,18 @@ Technically, all this is a set of configuration files, media files and LUA scrip
 
 The current state of the project (as of 23/01/2014) is proof of concept. There are many things to add and many things to fix or clean-up but it works in some kind of limited way.
 
-# Dependancies
+# Building
 
-Required dependancies are:
+In Ubuntu 14.04, from the **code** sub-directory:
 
-* sdl 2.0
-* libconfig
-* liblua
-* libpng
-* libgif
+git submodule init
+git submodule update
 
-# Build
+sudo apt-get install autoconf libavformat-dev libswscale-dev libsdl2-ttf-dev libpng12-dev libconfig-dev liblualib50-dev libsdl2-net-dev libgif-dev
 
-From the "code" sub-directory, you just have to issue common autotools commands:
-
-`autoreconf -i`  
-`./configure`   
-`make`
+autoreconf -i
+./configure
+make
 
 This will give you 2 binaries: **client/wog_client** and **server/wog_server**
 
