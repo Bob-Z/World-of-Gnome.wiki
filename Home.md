@@ -35,7 +35,7 @@ This will give you 2 binaries: **client/wog_client** and **server/wog_server**
 
 First you need a server running. For a server running demo01, from the "code" directory, you may type:
 
-./server/wog_server --input ../data/demo01
+    ./server/wog_server --input ../data/demo01
 
 You will then need to run **wog_client**. All data needed by **wog_client** are served by **wog_server**. You just have to connect to the server and the client will download the required files.
 You can pass all connection information directly on the command line:
@@ -45,6 +45,6 @@ You can pass all connection information directly on the command line:
 * pass: your password.
 
 To play as user "bob" in "demo01" on a locally running **wog_server**, from the "code" directory just type:
-`./client/wog_client -ip 127.0.0.1 -user bob -pass bob`
+    ./client/wog_client -ip 127.0.0.1 -user bob -pass bob
 
 All demo should have a "bob" user with password "bob". Nearly all demo should have a second user called "zed" with password "zed"
