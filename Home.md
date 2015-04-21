@@ -1,6 +1,7 @@
 Welcome to the World-of-Gnome wiki!
 
 ![demo01](https://github.com/Bob-Z/website/blob/master/demo01.gif)
+![demo03](https://github.com/Bob-Z/website/blob/master/demo03.gif)
 
 WoG is a proof of concept of a 2D wiki-MMORPG running on Linux.
 It's intended to be a framework for multiplayer role playing games in which players are able to have interactions with other player's characters or non-player's characters but also with the map itself.
