@@ -1,6 +1,6 @@
 Welcome to the World-of-Gnome wiki!
-
-![demo01](https://github.com/Bob-Z/website/blob/master/demo01.gif)
+![demo01_01](https://github.com/Bob-Z/website/blob/master/demo01_01.gif)
+![demo01_02](https://github.com/Bob-Z/website/blob/master/demo01_02.gif)
 ![demo03](https://github.com/Bob-Z/website/blob/master/demo03.gif)
 
 WoG is a proof of concept of a 2D wiki-MMORPG running on Linux.
