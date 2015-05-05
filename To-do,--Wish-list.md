@@ -24,14 +24,12 @@
 ## General
  - World selection
  - Timing selection (real-time, turn based, number of action point...)
- - Map display type (regular, isometric, hexagone...)
  - Sound
  - Animations ("bullet" between two sprites)
  - map list (multiple map files rendered by the client)
 
 ## Demo
  - Dungeon master like spell casting
- - Battle for Wesnoth media
 
 # DONE
 
@@ -58,7 +56,9 @@
  - Refactoring map (2 image set (foreground/background), 1 type set)
  - Replace strtok with a function detecting empty strings (strsep)
  - Pop-up window (same way speak screen is sent ?)
+ - Map display type (regular, isometric, hexagone...)
 
 ## Demo
  - Ant demo for infinite map creation
  - RLTiles media
+ - Battle for Wesnoth media
