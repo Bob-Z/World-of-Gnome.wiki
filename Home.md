@@ -1,8 +1,11 @@
 **Welcome to the World-of-Gnome wiki!
 
 [demo01 video](http://www.dailymotion.com/video/x2qdmk9_demo01_videogames)
+
 [demo02 video](http://www.dailymotion.com/video/x2qdp0i_demo02_videogames)
+
 [demo03 video](http://www.dailymotion.com/video/x2qdpxn_demo03_videogames)
+
 [demo04 video](http://www.dailymotion.com/video/x2qdpxn_demo04_videogames)
 
 WoG is a proof of concept of a 2D wiki-MMORPG running on Linux.
