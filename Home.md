@@ -1,6 +1,6 @@
 Welcome to the World-of-Gnome wiki!
 
-[demo01](www.dailymotion.com/embed/video/x2qdmk9)
+[demo01](https://www.dailymotion.com/embed/video/x2qdmk9)
 
 ![demo01_01](https://github.com/Bob-Z/website/blob/master/demo01_01.gif)
 ![demo01_02](https://github.com/Bob-Z/website/blob/master/demo01_02.gif)
