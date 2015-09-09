@@ -7,6 +7,7 @@
  - character sprite should be a list of stacked image file (useful for RLTiles puppets media)
 
 ## Server
+ - Add LUA functions to set-up complete map's set in one call.
  - Add cool down timer on action file (rather than on LUA script file).
  - item specific action (will probably appear in contextual menu on client side).
  - Quest system ?
