@@ -31,7 +31,7 @@ In Ubuntu 14.04, from the **code** sub-directory:
     git submodule init
     git submodule update
 
-    sudo apt-get install autoconf libavformat-dev libswscale-dev libsdl2-ttf-dev libpng12-dev libconfig-dev liblualib50-dev libsdl2-net-dev libgif-dev
+    sudo apt-get install autoconf libavformat-dev libswscale-dev libsdl2-ttf-dev libpng12-dev libconfig-dev liblualib50-dev libsdl2-net-dev libgif-dev libsdl2-mixer-dev
 
     autoreconf -i
     ./configure
