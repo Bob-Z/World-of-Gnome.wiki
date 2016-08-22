@@ -1,4 +1,4 @@
-**Welcome to the World-of-Gnome wiki!
+### Welcome to the World-of-Gnome wiki!
 
 [demo01 video](http://www.dailymotion.com/video/x2qdmk9_demo01_videogames)
 
