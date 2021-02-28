@@ -1,5 +1,7 @@
 ### Welcome to the World-of-Gnome wiki!
 
+[![Alt text](https://img.youtube.com/vi/LiqYKO5mKIU/0.jpg)](https://www.youtube.com/watch?v=LiqYKO5mKIU)
+
 [demo01 video](http://www.dailymotion.com/video/x2qdmk9_demo01_videogames)
 
 [demo02 video](http://www.dailymotion.com/video/x2qdp0i_demo02_videogames)
