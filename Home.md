@@ -1,14 +1,9 @@
 ### Welcome to the World-of-Gnome wiki!
 
-[![Alt text](https://img.youtube.com/vi/LiqYKO5mKIU/0.jpg)](https://www.youtube.com/watch?v=LiqYKO5mKIU)
-
-[demo01 video](http://www.dailymotion.com/video/x2qdmk9_demo01_videogames)
-
-[demo02 video](http://www.dailymotion.com/video/x2qdp0i_demo02_videogames)
-
-[demo03 video](http://www.dailymotion.com/video/x2qdpxn_demo03_videogames)
-
-[demo04 video](http://www.dailymotion.com/video/x2qdpxn_demo04_videogames)
+[![Alt text](https://img.youtube.com/vi/FhElI_lLDes/0.jpg)](https://www.youtube.com/watch?v=FhElI_lLDes)
+[![Alt text](https://img.youtube.com/vi/vWoeDwdbx6U/0.jpg)](https://www.youtube.com/watch?v=vWoeDwdbx6U)
+[![Alt text](https://img.youtube.com/vi/bC2CPYGwbZc/0.jpg)](https://www.youtube.com/watch?v=bC2CPYGwbZc)
+[![Alt text](https://img.youtube.com/vi/yZlBtDUhZjI/0.jpg)](https://www.youtube.com/watch?v=yZlBtDUhZjI)
 
 WoG is a proof of concept of a 2D wiki-MMORPG running on Linux.
 It's intended to be a framework for multiplayer role playing games in which players are able to have interactions with other player's characters or non-player's characters but also with the map itself.
